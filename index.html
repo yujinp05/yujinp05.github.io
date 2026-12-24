@@ -1,187 +1,422 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
         <link rel="icon" href="./assets/images/favicon.ico">
-        <meta property="og:title" content="YuJin Park">
+
+        <meta property="og:title" content="Yujin Park">
         <meta property="og:type" content="website">
-        <meta property="og:url" content="https://yujinp05.github.io">
-        <meta property="og:description" content="Yujin Park">
-        <meta itemprop="name" content="YuJin Park">
-        <meta itemprop="description" content="Yujin Park">
+        <meta property="og:url" content="https://yujinp05.github.io/">
+        <meta
+            property="og:description"
+            content="Yujin Park, Assistant Professor, Division of Data Science, Yonsei University Mirae Campus">
+
+        <meta itemprop="name" content="Yujin Park">
+        <meta
+            itemprop="description"
+            content="Yujin Park, Assistant Professor, Division of Data Science, Yonsei University Mirae Campus">
+
         <meta itemprop="url" content="https://yujinp05.github.io/">
-        <meta itemprop="thumbnailUrl" content="https://yujinp05.github.io/">
+
+        <meta
+            itemprop="thumbnailUrl"
+            content="https://yujinp05.github.io/assets/images/photo_1.jpg">
+
         <meta
             itemprop="image"
             content="https://yujinp05.github.io/assets/images/photo_1.jpg">
+
         <meta
             itemprop="imageUrl"
             content="https://yujinp05.github.io/assets/images/photo_1.jpg">
+
         <meta
             property="og:image"
             content="https://yujinp05.github.io/assets/images/photo_1.jpg">
-            
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" />
-        <link rel="stylesheet" href="./css/style.css" />
+
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+
+        <link rel="stylesheet" href="./css/style.css">
+
         <title>Yujin Park</title>
     </head>
 
     <body>
         <div id="wrap">
+
+            <!-- Mobile Navigation -->
             <nav class="menu__mo">
-                <input type="checkbox" id="menu__hamburger">
+                <input
+                    type="checkbox"
+                    id="menu__hamburger"
+                    aria-label="Toggle navigation menu">
+
                 <label class="menu__action" for="menu__hamburger">
                     <div class="hamburger"></div>
                 </label>
+
                 <ul>
-                    <li class="on"><a href="./index.html">Home</a></li>
-                    <li><a href="./Publications.html">Publications</a></li>
-                    <li><a href="./Photo.html">Photo</a></li>
+                    <li class="on">
+                        <a href="./index.html" aria-current="page">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="./Publications.html">Publications</a>
+                    </li>
+
+                    <li>
+                        <a href="./Photo.html">Photo</a>
+                    </li>
                 </ul>
             </nav>
+
+            <!-- Desktop Navigation -->
             <nav class="menu__pc">
                 <ul>
-                    <li class="on"><a href="./index.html">Home</a></li>
-                    <li><a href="./Publications.html">Publications</a></li>
-                    <li><a href="./Photo.html">Photo</a></li>
+                    <li class="on">
+                        <a href="./index.html" aria-current="page">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="./Publications.html">Publications</a>
+                    </li>
+
+                    <li>
+                        <a href="./Photo.html">Photo</a>
+                    </li>
                 </ul>
             </nav>
+
+
             <main>
                 <section class="container">
+
+                    <!-- Profile -->
                     <div class="profile">
-                        
-                            <div class="profile__image">
-                                <img src="./assets/images/photo_2.jpg" alt="Yujin Park" width="260">
-                            </div>
-                        
-                            <div class="profile__content">
-                            
-                                <h3 class="name">Yujin Park</h3>
-                                
-                                <p class="title">
-                                
-                                    Division of Data Science, Department of Information & Statistics, Yonsei University (Mirae), Republic of Korea
-                                </p>
-                                
-                                <ul class="info">
-                                    <li><strong>Office</strong>: Changjo Hall 170</li>
-                                    <li><strong>Email</strong> : <a href="mailto:yujinpark@yonsei.ac.kr">yujinpark@yonsei.ac.kr</a></li>
-                                    <li><strong>Phone</strong> : <a href="tel:033-760-2246">033-760-2246</a></li>
-                                    <li><strong>Google Scholar</strong>:  
-                                    <a href="https://scholar.google.com/citations?user=sU1tAKYAAAAJ&hl=en" target="_blank">Link</a>
-                                    </li>
-                                    <li><strong>HDFD Lab</strong>:  
-                                    <a href="https://yujinp05.github.io/HDFD" target="_blank">Link</a>
-                                    </li>
-                                </ul>
-                                
-                            </div>
-                                
+
+                        <div class="profile__image">
+                            <img
+                                src="./assets/images/photo_2.jpg"
+                                alt="Yujin Park"
+                                width="260">
                         </div>
-                        <h3><span>Education</span></h3>
-                         <ul class="list__bar">
-                            <li>Ph.D. in Statistics, <a href="https://ewha.ac.kr" target="_blank" style="color: orange">Ewha Womans University</a>, Seoul, South Korea, 2024 (Advisor: Jae Keun Yoo) </li>
-                            <li>B.S. in Health Education and Management / Statistics, <a href="https://ewha.ac.kr" target="_blank" style="color: orange">Ewha Womans University</a>, Seoul, South Korea, 2020</li>           
-                        </ul>
-                    
-                        <h3><span>Employment</span></h3>
-                        <dl class="list__bar">
 
-                                <li>Assistant Professor, Division of Data Science, Yonsei University (Mirae), March 2026 - present</li>
-                                <li>Engineer, Flash Product Engineering Team/ Manufacturing Quality & Reliability Team, Memory Business, Samsung Electronics, September 2024 - February 2026</li>
-                                <li>Visiting research student, University of Windsor, July 2022 - January 2023</li>
-                                <li>Researcher, Seoul National University Hospital, April 2020 - December 2020</li>
-                
-                        </dl>
+                        <div class="profile__content">
 
-                        <h3><span>Projects</span></h3>
-                        <dl class="list__bar">
-                                <li>Future-Leading Research Initiative, Yonsei University, March 2026 - February 2029 (Principal Investigator)</li>
-                                <li>Development of sufficient dimension reduction methods, Ewha Womans University, August 2020 - September 2024 (Researcher) </li>
-                                <li>Development of algorithms for improving autonomous driving performance using big data and AI in a mixed environment of autonomous and non-autonomous vehicles, Institute of Information and Communications Technology Planning & Evaluation (IITP), May 2022 - April 2023 (Researcher)</li>
-                                <li>Study on the utilization of unstructured economic data using noise filtering and sufficient dimension reduction, Bank of Korea, January 2023 - March 2023 (Researcher)</li>
-                                <li>Study on improving early warning and risk management capacity for Vietnam's financial sector, National Financial Supervisory Commission and the Korea International Cooperation Agency (KOICA), May 2022 - December 2023 (Researcher)</li>
-                                <li>Statistical analysis for the 2021 Ewha Core Competence Assessment, Ewha Womans University, September 2021 - February 2022 (Researcher)</li>
-                                <li>Statistical analysis for quality management of rare disease registration statistics, Seoul National University Hospital, April 2020 - December 2020 (Researcher)
-                            </li>
-                        </dl>
+                            <h3 class="name">Yujin Park</h3>
 
-                        <h3><span>Research Interest</span></h3>
-                        <ul class="list__bar">
-                            <li>Sufficient dimension reduction </li>
-                            <li>Functional data analysis</li>
-                            <li>Statistical quality control</li>
-                            <li>Statistical learning and data science</li>
-                        </ul>
+                            <p class="title">
+                                Assistant Professor<br>
+                                Division of Data Science<br>
+                                Department of Information &amp; Statistics<br>
+                                Yonsei University Mirae Campus, South Korea
+                            </p>
 
-                        <h3><span>Academic Service</span></h3>
-                        Peer Reviewer
-                        <ul class="list__bar">
-                            <li>Quality and Quantity </li>
-                            <li>Discover Artificial Intelligence </li>
-                            <li>Travel Behaviour and Society  </li>
-                            <li>Scientific Reports</li>
-                            <li>IEEE Access</li>
-                        </ul>
-                        
-                        <h3><span>Awards</span></h3>
-                        <ul class="list__bar">
-                            <li>Best Thesis Award (Ewha Womans University), 2024 </li>
-                            <li>Graduate Student Paper Presentation (The Korean Statistical Society) Encouragement Award, 2023 </li>
-                            <li>Competition (NH Investment & Securities) Participation Award in customer clustering, 2020</li>
+                            <ul class="info">
 
-                        </ul>
+                                <li>
+                                    <strong>Office</strong>:
+                                    Room 170, Changjo Hall
+                                </li>
 
-                        <h3><span>Teaching</span></h3>
-                        <p>
-                        Yonsei University 
-                        </p>
-                        <ul class="list__bar">
-                            <li>Regression Analysis (IST3016), Fall 2026 </li>
-                            <li>Introduction to Data Science (YHL1036), Fall 2026 </li>
-                            <li>Python Application (PHF3005), Fall 2026 </li>
-                            <li>Healthcare Capstone Design (PHF4008), Fall 2026 </li>
-                            <li>Mathematical Statistics (IST3032), Spring 2026 </li>
-                            <li>Linear Model (IST6005), Spring 2026 </li>
+                                <li>
+                                    <strong>Email</strong>:
+                                    <a href="mailto:yujinpark@yonsei.ac.kr">
+                                        yujinpark@yonsei.ac.kr
+                                    </a>
+                                </li>
 
-                        </ul>
-                    
-                        
+                                <li>
+                                    <strong>Phone</strong>:
+                                    <a href="tel:+82337602246">
+                                        +82-33-760-2246
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <strong>Google Scholar</strong>:
+                                    <a
+                                        href="https://scholar.google.com/citations?user=sU1tAKYAAAAJ&amp;hl=en"
+                                        target="_blank"
+                                        rel="noopener noreferrer">
+                                        Link
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <strong>HDFD Lab</strong>:
+                                    <a
+                                        href="https://yujinp05.github.io/HDFD"
+                                        target="_blank"
+                                        rel="noopener noreferrer">
+                                        Link
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Education -->
+                    <h3><span>Education</span></h3>
+
+                    <ul class="list__bar">
+
+                        <li>
+                            Ph.D. in Statistics,
+                            <a
+                                href="https://ewha.ac.kr"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style="color: orange;">
+                                Ewha Womans University</a>,
+                            Seoul, South Korea, 2024
+                            (Advisor: Jae Keun Yoo)
+                        </li>
+
+                        <li>
+                            B.S. in Health Education and Management / Statistics,
+                            <a
+                                href="https://ewha.ac.kr"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style="color: orange;">
+                                Ewha Womans University</a>,
+                            Seoul, South Korea, 2020
+                        </li>
+
+                    </ul>
+
+
+                    <!-- Employment -->
+                    <h3><span>Employment</span></h3>
+
+                    <ul class="list__bar">
+
+                        <li>
+                            Assistant Professor,
+                            Division of Data Science,
+                            Yonsei University Mirae Campus,
+                            March 2026 &ndash; Present
+                        </li>
+
+                        <li>
+                            Engineer,
+                            Flash Product Engineering Team /
+                            Manufacturing Quality &amp; Reliability Team,
+                            Memory Business, Samsung Electronics,
+                            September 2024 &ndash; February 2026
+                        </li>
+
+                        <li>
+                            Visiting Research Student,
+                            University of Windsor,
+                            July 2022 &ndash; January 2023
+                        </li>
+
+                        <li>
+                            Researcher,
+                            Seoul National University Hospital,
+                            April 2020 &ndash; December 2020
+                        </li>
+
+                    </ul>
+
+
+                    <!-- Research Projects -->
+                    <h3><span>Research Projects</span></h3>
+
+                    <ul class="list__bar">
+
+                        <li>
+                            Future-Leading Research Initiative,
+                            Yonsei University,
+                            March 2026 &ndash; February 2029
+                            (Principal Investigator)
+                        </li>
+
+                        <li>
+                            Development of sufficient dimension reduction methods,
+                            Ewha Womans University,
+                            August 2020 &ndash; September 2024
+                            (Researcher)
+                        </li>
+
+                        <li>
+                            Study on improving early warning and risk management
+                            capacity for Vietnam's financial sector,
+                            National Financial Supervisory Commission and
+                            the Korea International Cooperation Agency (KOICA),
+                            May 2022 &ndash; December 2023
+                            (Researcher)
+                        </li>
+
+                        <li>
+                            Development of algorithms for improving autonomous
+                            driving performance using big data and AI in a
+                            mixed environment of autonomous and non-autonomous vehicles,
+                            Institute of Information and Communications Technology
+                            Planning &amp; Evaluation (IITP),
+                            May 2022 &ndash; April 2023
+                            (Researcher)
+                        </li>
+
+                        <li>
+                            Study on the utilization of unstructured economic data
+                            using noise filtering and sufficient dimension reduction,
+                            Bank of Korea,
+                            January 2023 &ndash; March 2023
+                            (Researcher)
+                        </li>
+
+                        <li>
+                            Statistical analysis for the 2021 Ewha Core Competence Assessment,
+                            Ewha Womans University,
+                            September 2021 &ndash; February 2022
+                            (Researcher)
+                        </li>
+
+                        <li>
+                            Statistical analysis for quality management of
+                            rare disease registration statistics,
+                            Seoul National University Hospital,
+                            April 2020 &ndash; December 2020
+                            (Researcher)
+                        </li>
+
+                    </ul>
+
+
+                    <!-- Research Interests -->
+                    <h3><span>Research Interests</span></h3>
+
+                    <ul class="list__bar">
+
+                        <li>Sufficient dimension reduction</li>
+
+                        <li>Functional data analysis</li>
+
+                        <li>Statistical quality control</li>
+
+                        <li>Statistical learning and data science</li>
+
+                    </ul>
+
+
+                    <!-- Academic Service -->
+                    <h3><span>Academic Service</span></h3>
+
+                    <p><strong>Peer Reviewer</strong></p>
+
+                    <ul class="list__bar">
+
+                        <li><em>Quality &amp; Quantity</em></li>
+
+                        <li><em>Discover Artificial Intelligence</em></li>
+
+                        <li><em>Travel Behaviour and Society</em></li>
+
+                        <li><em>Scientific Reports</em></li>
+
+                        <li><em>IEEE Access</em></li>
+
+                    </ul>
+
+
+                    <!-- Awards -->
+                    <h3><span>Awards</span></h3>
+
+                    <ul class="list__bar">
+
+                        <li>
+                            Best Thesis Award,
+                            Ewha Womans University, 2024
+                        </li>
+
+                        <li>
+                            Encouragement Award,
+                            Graduate Student Paper Presentation,
+                            The Korean Statistical Society, 2023
+                        </li>
+
+                        <li>
+                            Participation Award,
+                            NH Investment &amp; Securities Competition
+                            (Customer Clustering), 2020
+                        </li>
+
+                    </ul>
+
+
+                    <!-- Teaching -->
+                    <h3><span>Teaching</span></h3>
+
+                    <p><strong>Yonsei University</strong></p>
+
+                    <ul class="list__bar">
+
+                        <li>
+                            Regression Analysis (IST3016), Fall 2026
+                        </li>
+
+                        <li>
+                            Bayesian Statistics (IST6024), Fall 2026
+                        </li>
+
+                        <li>
+                            Introduction to Data Science (YHL1036), Fall 2026
+                        </li>
+
+                        <li>
+                            Python Application (PHF3005), Fall 2026
+                        </li>
+
+                        <li>
+                            Healthcare Capstone Design (PHF4008), Fall 2026
+                        </li>
+
+                        <li>
+                            Mathematical Statistics (IST3032), Spring 2026
+                        </li>
+
+                        <li>
+                            Linear Model (IST6005), Spring 2026
+                        </li>
+
+                    </ul>
+
                 </section>
             </main>
+
+
+            <!-- Footer -->
             <footer>
                 <div class="link__item">
-                    
-                    <a href="https://www.linkedin.com/in/yujin-p-72a4a3146" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="mailto:yujinpark@yonsei.ac.kr"><i class="fa-sharp fa-regular fa-envelope"></i></a>
+
+                    <a
+                        href="https://www.linkedin.com/in/yujin-p-72a4a3146"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a
+                        href="mailto:yujinpark@yonsei.ac.kr"
+                        aria-label="Email">
+                        <i class="fa-sharp fa-regular fa-envelope"></i>
+                    </a>
+
                 </div>
             </footer>
+
         </div>
     </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
